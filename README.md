@@ -14,7 +14,7 @@ Servir la carpeta y abrir `http://localhost:8000`:
 python -m http.server 8000
 ```
 
-Los casos de estudio usan Tailwind. Si cambian sus estilos:
+Los casos de estudio (`proyectos/` y `en/proyectos/`) usan Tailwind. Si cambian sus estilos:
 
 ```bash
 npx tailwindcss@3.4.17 -i css/tw-input.css -o css/tw.css --minify
@@ -24,7 +24,9 @@ Cada push a `main` se publica automáticamente.
 
 ## Estructura
 
-- `index.html`: home con las seis escenas
+- `index.html`: home con las seis escenas (español)
+- `en/`: versión en inglés de la home y de los casos de estudio
+- `cv/`: CV en español e inglés para descargar
 - `css/portfolio.css` y `js/portfolio.js`: estilos y animación de la home
 - `proyectos/`: casos de estudio
 - `css/tw-input.css`: estilos fuente de los casos (el `tw.css` compilado no se edita a mano)

@@ -1,6 +1,6 @@
 // Build: npx tailwindcss@3.4.17 -i css/tw-input.css -o css/tw.css --minify
 module.exports = {
-    content: ['./index.html', './proyectos/*.html', './js/*.js'],
+    content: ['./proyectos/*.html', './en/proyectos/*.html'],
     theme: {
         extend: {
             fontFamily: {

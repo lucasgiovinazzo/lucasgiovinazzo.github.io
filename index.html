@@ -14,13 +14,17 @@
     <meta property="og:url" content="https://lucasgiovinazzo.com/">
     <meta property="og:image" content="https://lucasgiovinazzo.com/images/proyectos/ispm-home.webp">
     <meta property="og:locale" content="es_AR">
+    <meta property="og:locale:alternate" content="en_US">
+    <link rel="alternate" hreflang="es" href="https://lucasgiovinazzo.com/">
+    <link rel="alternate" hreflang="en" href="https://lucasgiovinazzo.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://lucasgiovinazzo.com/">
 
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23000%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27monospace%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23F59E0B%27 text-anchor=%27middle%27%3ELG%3C/text%3E%3C/svg%3E">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/portfolio.css?v=20261128">
     <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -32,7 +36,8 @@
             <span class="mark">LG</span>
             <span>Lucas Giovinazzo</span>
         </a>
-        <nav class="top-links" aria-label="Perfiles">
+        <nav class="top-links" aria-label="Perfiles e idioma">
+            <a class="pill lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
             <a class="pill" href="https://github.com/lucasgiovinazzo" target="_blank" rel="noopener">GITHUB <span class="arr" aria-hidden="true">↗</span></a>
             <a class="pill" href="https://www.linkedin.com/in/lucas-giovinazzo" target="_blank" rel="noopener">LINKEDIN <span class="arr" aria-hidden="true">↗</span></a>
         </nav>
@@ -68,12 +73,12 @@
                         <div class="mon-base"></div>
                     </div>
                     <div class="copy hero-copy">
-                        <p class="status"><span class="live"></span>DISPONIBLE PARA PROYECTOS</p>
+                        <p class="status"><span class="live"></span>DISPONIBLE PARA EMPLEO Y PROYECTOS</p>
                         <p class="eyebrow">DESARROLLO WEB FULL STACK</p>
                         <h1 class="h" id="t-inicio"><span class="ln">Plataformas web</span><br><span class="ln">en producción<span class="acc">.</span></span></h1>
                         <p class="body">Soy Lucas Giovinazzo. Construyo sitios, campus virtuales y sistemas de turnos para instituciones y negocios, de la base de datos a la interfaz.</p>
                     </div>
-                    <a class="cue" href="#entrada" data-go="1"><span class="cue-text">DESPLAZATE PARA ENTRAR</span><span class="mouse" aria-hidden="true"><span></span></span><span class="sr-only">Ir a los proyectos</span></a>
+                    <a class="cue" href="#entrada" data-go="1" aria-label="Ir a los proyectos"><span class="cue-text" aria-hidden="true">DESPLAZATE PARA ENTRAR</span><span class="mouse" aria-hidden="true"><span></span></span></a>
                 </div>
             </section>
 
@@ -113,7 +118,7 @@
                     <ul class="feats" aria-label="Qué incluye la plataforma">
                         <li class="feat f1">
                             <h3><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f5a524" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>MESAS DE EXAMEN</h3>
-                            <p>Constancia descargable y actas por mail</p>
+                            <p>Diciembre 2026: inscripción y actas por la plataforma</p>
                         </li>
                         <li class="feat f2">
                             <h3><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f5a524" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"></path><path d="M6 12v5c3 2 9 2 12 0v-5"></path></svg>CAMPUS VIRTUAL</h3>
@@ -131,7 +136,7 @@
                     <div class="copy copy-ispm">
                         <p class="eyebrow"><span class="live"></span>EN PRODUCCIÓN · ISPM</p>
                         <h2 class="h" id="t-ispm">Un instituto entero en una plataforma<span class="acc">.</span></h2>
-                        <p class="body">Sitio, inscripción de alumnos, mesas de examen y campus virtual para el Instituto Superior Perito Moreno. Backend propio en PHP + MySQL.</p>
+                        <p class="body">Sitio, inscripción de alumnos, mesas de examen y campus virtual para el Instituto Superior Perito Moreno. Las mesas de diciembre 2026 se inscribieron y cerraron enteras por la plataforma. Backend propio en PHP + MySQL.</p>
                         <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Playwright</li></ul>
                         <div class="links">
                             <a href="https://ispm.edu.ar" target="_blank" rel="noopener">VER SITIO ↗</a>
@@ -156,15 +161,15 @@
                     <div class="copy copy-proy">
                         <p class="eyebrow">MÁS PROYECTOS</p>
                         <h2 class="h" id="t-proy">Cada cliente, un sistema a medida<span class="acc">.</span></h2>
-                        <p class="body">Turnos con pago online, un simulador para el laboratorio de robótica, un campus de demostración y una plantilla que arma landings desde un JSON.</p>
+                        <p class="body">Turnos con seña por Mercado Pago, un simulador para el laboratorio de robótica, mi estudio de desarrollo web y una plantilla que arma landings desde un JSON.</p>
                         <div class="links"><a class="go" href="#stack" data-go="4">VER EL STACK →</a></div>
                     </div>
 
                     <div class="panels">
                         <article class="panel p1">
-                            <img src="images/proyectos/dermatoh-home-600.webp" width="600" height="375" alt="Sitio de dermatoH con reserva de turnos" loading="lazy" decoding="async">
+                            <img src="images/proyectos/dermatoh-v4-home-600.webp" width="600" height="375" alt="Portada del sitio de dermatoH con el Dr. Hernayes y el botón para reservar turno" loading="lazy" decoding="async">
                             <div class="panel-body">
-                                <p class="eyebrow">SALUD · TURNOS ONLINE</p>
+                                <p class="eyebrow">SALUD · TURNOS CON SEÑA</p>
                                 <h3><a href="proyectos/dermatoh.html">dermatoH</a></h3>
                                 <ul class="tags"><li>Node.js</li><li>Neon Postgres</li><li>Mercado Pago</li></ul>
                                 <div class="links"><a class="go" href="https://dermatoh.vercel.app" target="_blank" rel="noopener">VER SITIO ↗</a><a href="proyectos/dermatoh.html">CASO →</a></div>
@@ -180,12 +185,12 @@
                             </div>
                         </article>
                         <article class="panel p3">
-                            <img src="images/proyectos/we-campus-alumno-600.webp" width="600" height="375" alt="Campus virtual de demostración, vista del alumno" loading="lazy" decoding="async">
+                            <img src="images/proyectos/web-enterprises-home-600.webp" width="600" height="375" alt="Portada de webenterprises.dev: Entrá al mundo de tu próxima web" loading="lazy" decoding="async">
                             <div class="panel-body">
-                                <p class="eyebrow">CAMPUS VIRTUAL · DEMO</p>
-                                <h3><a href="proyectos/web-enterprises.html">Instituto de demostración</a></h3>
-                                <ul class="tags"><li>JS Modules</li><li>Vite</li><li>Node test</li></ul>
-                                <div class="links"><a class="go" href="proyectos/web-enterprises.html">CASO DE ESTUDIO →</a></div>
+                                <p class="eyebrow">ESTUDIO PROPIO</p>
+                                <h3><a href="proyectos/web-enterprises.html">Web Enterprises</a></h3>
+                                <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li></ul>
+                                <div class="links"><a class="go" href="https://webenterprises.dev" target="_blank" rel="noopener">VER SITIO ↗</a><a href="proyectos/web-enterprises.html">CASO →</a></div>
                             </div>
                         </article>
                         <article class="panel p4">
@@ -275,11 +280,13 @@
                     <div class="copy contact-copy">
                         <p class="eyebrow">CONTACTO</p>
                         <h2 class="h" id="t-contacto">¿Un proyecto o una vacante? Hablemos<span class="acc">.</span></h2>
-                        <p class="body">Respondo en español, inglés o portugués. Buenos Aires, Argentina · remoto o presencial.</p>
+                        <p class="body">Respondo en español, inglés o portugués. Buenos Aires, Argentina · trabajo remoto.</p>
+                        <p class="mail"><a href="mailto:lucas.giovinazzo@hotmail.com">lucas.giovinazzo@hotmail.com</a></p>
                         <div class="buttons">
-                            <a class="lg-btn main" href="https://www.linkedin.com/in/lucas-giovinazzo" target="_blank" rel="noopener">LINKEDIN ↗</a>
-                            <a class="lg-btn" href="https://github.com/lucasgiovinazzo" target="_blank" rel="noopener">GITHUB ↗</a>
-                            <a class="lg-btn" href="https://www.linkedin.com/in/lucas-giovinazzo" target="_blank" rel="noopener">CV · PEDILO POR LINKEDIN</a>
+                            <a class="lg-btn main" href="mailto:lucas.giovinazzo@hotmail.com">ESCRIBIME</a>
+                            <a class="lg-btn" href="cv/LucasGiovinazzo-CV-ES.pdf" download>CV EN ESPAÑOL ↓</a>
+                            <a class="lg-btn" href="cv/LucasGiovinazzo-CV-EN.pdf" download hreflang="en">CV IN ENGLISH ↓</a>
+                            <a class="lg-btn" href="https://www.linkedin.com/in/lucas-giovinazzo" target="_blank" rel="noopener">LINKEDIN ↗</a>
                         </div>
                     </div>
                     <p class="copyright">© 2026 LUCAS GIOVINAZZO</p>

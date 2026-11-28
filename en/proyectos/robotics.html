@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Case study: simulator with lessons and live block-based control of robots for UAI Robotics.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23000%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27monospace%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23F59E0B%27 text-anchor=%27middle%27%3ELG%3C/text%3E%3C/svg%3E">
+    <title>PaperOne XXI Robots - Case study</title>
+    <link rel="alternate" hreflang="es" href="https://lucasgiovinazzo.com/proyectos/robotics.html">
+    <link rel="alternate" hreflang="en" href="https://lucasgiovinazzo.com/en/proyectos/robotics.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="../../css/tw.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glow { background: radial-gradient(60% 55% at 50% 45%, rgba(245,158,11,.16), transparent 70%); }
+        :focus-visible { outline: 2px solid #F59E0B; outline-offset: 3px; }
+    </style>
+</head>
+<body class="bg-black text-white antialiased overflow-x-hidden">
+    <nav class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between font-mono text-sm">
+        <a href="../index.html" class="font-bold hover:text-amber-500 transition-colors" aria-label="Home">LG</a>
+        <span class="flex items-center gap-6"><a href="../../proyectos/robotics.html" hreflang="es" lang="es" class="text-zinc-400 hover:text-white transition-colors">ES</a><a href="../index.html#proyectos" class="text-zinc-400 hover:text-white transition-colors">All projects</a></span>
+    </nav>
+
+    <header class="px-6 pt-10 md:pt-16">
+        <div class="max-w-5xl mx-auto">
+            <h1 class="font-mono font-extrabold tracking-tight text-5xl md:text-7xl break-words">PaperOne XXI</h1>
+            <p class="font-mono text-xl md:text-2xl text-amber-400 mt-3">Programming robots from the browser</p>
+            <div class="mt-8 md:grid md:grid-cols-[1fr_auto] md:gap-16 items-start">
+                <p class="text-lg text-zinc-300 leading-relaxed max-w-[60ch]">A simulator with lessons for learning to program a robot with blocks, and an interface to drive the lab's 6 ESP32 robots live over MQTT. I built it as a volunteer at UAI Robotics.</p>
+                <dl class="mt-8 md:mt-0 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-1 gap-4 font-mono text-sm">
+                <div><dt class="text-zinc-400">Year</dt><dd class="mt-1 [overflow-wrap:anywhere]">2026</dd></div>
+                <div><dt class="text-zinc-400">Role</dt><dd class="mt-1 [overflow-wrap:anywhere]">UAI Robotics, volunteer</dd></div>
+                <div><dt class="text-zinc-400">Access</dt><dd class="mt-1 [overflow-wrap:anywhere]"><a href="https://robot-simulator-five.vercel.app" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-4">robot-simulator-five.vercel.app</a></dd></div>
+                </dl>
+            </div>
+            <figure class="relative mt-12 md:mt-16">
+                <div class="glow absolute -inset-x-6 -inset-y-16 pointer-events-none" aria-hidden="true"></div>
+                <div class="relative">
+                    <div class="rounded-xl border border-white/10 bg-zinc-900 overflow-hidden">
+                        <div class="flex items-center gap-3 px-4 h-9 border-b border-white/10 font-mono text-xs text-zinc-400">
+                            <span class="flex gap-1.5 shrink-0" aria-hidden="true"><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i></span>
+                            <span class="truncate">robot-simulator-five.vercel.app</span>
+                        </div>
+                        <img src="../../images/proyectos/robotics-sim-sandbox.webp" width="1200" height="750" fetchpriority="high" alt="Simulator sandbox: a program that avoids walls using the sensor, and the Arduino code it generates" class="block w-full h-auto">
+                    </div>
+                </div>
+                <figcaption class="relative text-sm text-zinc-400 mt-3">Sandbox: a program that moves forward and turns when the sensor detects a wall. Below, the sketch line currently running.</figcaption>
+            </figure>
+        </div>
+    </header>
+
+    <main class="px-6 mt-14 md:mt-20">
+        <div class="max-w-5xl mx-auto">
+
+            <section class="md:grid md:grid-cols-[13rem_1fr] md:gap-10 py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-6 md:mb-0">The problem</h2>
+                <div class="max-w-[65ch]">
+                    <div class="space-y-4 text-zinc-300 leading-relaxed">
+                    <p>To move a robot for the first time, a student had to learn the microcontroller, the Arduino IDE, C++, the H-bridge and control logic all at once. If anything failed, the robot simply did nothing.</p>
+                    <p>We needed a way for someone who had never programmed to see the robot move in the first few minutes, first on screen and then on the real hardware.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="md:grid md:grid-cols-[13rem_1fr] md:gap-10 py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-6 md:mb-0">What I built</h2>
+                <div class="max-w-[65ch]">
+                    <dl>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Simulator with 8 lessons</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">From “Blocks” to “Integration”, through sequences, variables, loops and sensors. Each lesson explains the concept, sets a challenge and checks on its own whether the robot met the goal. The next one unlocks when the previous one is done.</dd>
+                        </div>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Simulated distance sensor</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">The robot measures the distance to the obstacle ahead, like the real robot's ultrasonic sensor, so programs can decide what to do when something blocks the way.</dd>
+                        </div>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Sandbox with a map editor</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">Free practice with every block: draw walls, start and goal on a grid, and the map is saved in the browser.</dd>
+                        </div>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Code for the real robot</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">Next to the blocks, a complete Arduino UNO sketch is generated, ready to upload, and while the program runs the current line is highlighted.</dd>
+                        </div>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Live fleet control</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">In the lab: custom blocks and a console with arrows and keyboard to drive the 6 ESP32 robots over MQTT, with an emergency stop that halts all of them at once.</dd>
+                        </div>
+                    </dl>
+                </div>
+            </section>
+
+
+            <section class="py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-8">More screens</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    <figure class="min-w-0">
+                    <div class="rounded-xl border border-white/10 bg-zinc-900 overflow-hidden">
+                        <div class="flex items-center gap-3 px-4 h-9 border-b border-white/10 font-mono text-xs text-zinc-400">
+                            <span class="flex gap-1.5 shrink-0" aria-hidden="true"><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i></span>
+                            <span class="truncate">robot-simulator-five.vercel.app</span>
+                        </div>
+                        <img src="../../images/proyectos/robotics-sim-leccion.webp" width="1200" height="750" loading="lazy" alt="First simulator lesson with the explanation, the blocks and the robot reaching the goal" class="block w-full h-auto">
+                    </div>
+                        <figcaption class="text-sm text-zinc-400 mt-3 leading-relaxed">Lesson 1: explanation on the left, blocks in the middle, simulator and code on the right.</figcaption>
+                    </figure>
+                    <figure class="min-w-0">
+                    <div class="rounded-xl border border-white/10 bg-zinc-900 overflow-hidden">
+                        <div class="flex items-center gap-3 px-4 h-9 border-b border-white/10 font-mono text-xs text-zinc-400">
+                            <span class="flex gap-1.5 shrink-0" aria-hidden="true"><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i></span>
+                            <span class="truncate">robotics / web / index.html</span>
+                        </div>
+                        <img src="../../images/proyectos/robotics-blockly.webp" width="1200" height="750" loading="lazy" alt="Live control interface with a block program and the generated code" class="block w-full h-auto">
+                    </div>
+                        <figcaption class="text-sm text-zinc-400 mt-3 leading-relaxed">The control interface for the real robots. Local screenshot, no robots connected.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+
+            <section class="md:grid md:grid-cols-[13rem_1fr] md:gap-10 py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-6 md:mb-0">Stack</h2>
+                <div class="max-w-[65ch]">
+                    <div class="space-y-8">
+                    <div>
+                        <h3 class="text-zinc-400 text-sm mb-3">Simulator</h3>
+                        <ul class="flex flex-wrap gap-2 font-mono text-sm">
+                            <li class="px-3 py-1 border border-white/15 rounded">JavaScript</li> <li class="px-3 py-1 border border-white/15 rounded">Blockly</li> <li class="px-3 py-1 border border-white/15 rounded">Canvas</li>
+                        </ul>
+                        <p class="text-zinc-400 mt-3 leading-relaxed">No build and no dependencies beyond Blockly: published as static files.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-zinc-400 text-sm mb-3">Robots</h3>
+                        <ul class="flex flex-wrap gap-2 font-mono text-sm">
+                            <li class="px-3 py-1 border border-white/15 rounded">Arduino UNO</li> <li class="px-3 py-1 border border-white/15 rounded">ESP32</li> <li class="px-3 py-1 border border-white/15 rounded">MQTT</li> <li class="px-3 py-1 border border-white/15 rounded">Python</li> <li class="px-3 py-1 border border-white/15 rounded">L298N</li> <li class="px-3 py-1 border border-white/15 rounded">HC-SR04</li>
+                        </ul>
+                        <p class="text-zinc-400 mt-3 leading-relaxed">The generated sketch targets an Arduino UNO with an H-bridge and an ultrasonic sensor. The lab robots receive JSON commands over MQTT through a Python bridge.</p>
+                    </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="md:grid md:grid-cols-[13rem_1fr] md:gap-10 py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-6 md:mb-0">Decisions</h2>
+                <div class="max-w-[65ch]">
+                    <div class="space-y-5 text-zinc-400 leading-relaxed">
+                    <p><strong class="font-mono text-white">One program for everything.</strong> The simulation, the highlighted line and the Arduino sketch all come from the same program tree. What moves on screen is what gets uploaded to the robot.</p>
+                    <p><strong class="font-mono text-white">Only the real robot's actions.</strong> The simulator only has moves that exist in the PaperOne firmware. Nothing works on screen that wouldn't work in the lab.</p>
+                    <p><strong class="font-mono text-white">Feedback describes, it doesn't correct.</strong> If the challenge isn't met, the simulator tells what the robot did, but never which block to change. The student does the reasoning.</p>
+                    <p><strong class="font-mono text-white">Emergency stop always visible.</strong> With six robots on a table, stopping everything has to be one click (or Esc) away from any screen.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-14 md:py-20 border-t border-white/10 md:grid md:grid-cols-[13rem_1fr] md:gap-10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-4 md:mb-0">See it live</h2>
+                <div>
+                    <p class="text-zinc-300 mb-6">The simulator is public and has a sandbox to try it without following the lessons. Control of the real robots only works in the lab.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://robot-simulator-five.vercel.app" target="_blank" rel="noopener" class="inline-flex items-center px-5 py-3 rounded-lg font-mono text-sm font-bold transition-colors bg-white text-black hover:bg-amber-400">Open the simulator</a>
+                        <a href="../index.html#proyectos" class="inline-flex items-center px-5 py-3 rounded-lg font-mono text-sm font-bold transition-colors border border-white/15 hover:border-white/40">See other projects</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="border-t border-white/10 py-10 px-6 font-mono text-sm">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-zinc-400">© 2026 Lucas Giovinazzo</p>
+            <div class="flex items-center gap-6">
+                <a href="https://github.com/lucasgiovinazzo" target="_blank" rel="noopener" class="text-zinc-400 hover:text-white transition-colors">GitHub</a>
+                <a href="https://www.linkedin.com/in/lucas-giovinazzo" target="_blank" rel="noopener" class="text-zinc-400 hover:text-white transition-colors">LinkedIn</a>
+                <a href="mailto:lucas.giovinazzo@hotmail.com" class="text-zinc-400 hover:text-white transition-colors">Email</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

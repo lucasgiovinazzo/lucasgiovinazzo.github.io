@@ -287,3 +287,22 @@ h2.h { font-size: clamp(27px, 7.8vw, 34px); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .wire { width: 38%; }
 }
+
+/* idioma, mail y CV (nov 2026) */
+.pill.lang { color: var(--acc); border-color: rgba(var(--acc-a), .45); }
+.mail { margin: 4px 0 0; font-family: var(--mono); font-size: 13px; letter-spacing: .04em; }
+.mail a { color: var(--acc); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.mail a:hover { color: var(--ink); }
+@media (max-width: 440px) {
+  .top { padding: 0 16px; gap: 8px; }
+  .brand { gap: 10px; font-size: 14px; }
+  .top-links { gap: 6px; }
+  .pill { padding: 0 9px; }
+}
+@media (max-width: 374px) {
+  .top { padding: 0 12px; }
+  .brand { gap: 8px; font-size: 13px; }
+  .top-links { gap: 4px; }
+  .pill { padding: 0 7px; letter-spacing: .02em; }
+}
+@media (max-width: 339px) { .brand .mark + span { display: none; } }

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Case study: website and booking system with a Mercado Pago deposit for a dermatology practice.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23000%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27monospace%27 font-size=%2716%27 font-weight=%27700%27 fill=%27%23F59E0B%27 text-anchor=%27middle%27%3ELG%3C/text%3E%3C/svg%3E">
+    <title>dermatoH - Case study</title>
+    <link rel="alternate" hreflang="es" href="https://lucasgiovinazzo.com/proyectos/dermatoh.html">
+    <link rel="alternate" hreflang="en" href="https://lucasgiovinazzo.com/en/proyectos/dermatoh.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="../../css/tw.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glow { background: radial-gradient(60% 55% at 50% 45%, rgba(245,158,11,.16), transparent 70%); }
+        :focus-visible { outline: 2px solid #F59E0B; outline-offset: 3px; }
+    </style>
+</head>
+<body class="bg-black text-white antialiased overflow-x-hidden">
+    <nav class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between font-mono text-sm">
+        <a href="../index.html" class="font-bold hover:text-amber-500 transition-colors" aria-label="Home">LG</a>
+        <span class="flex items-center gap-6"><a href="../../proyectos/dermatoh.html" hreflang="es" lang="es" class="text-zinc-400 hover:text-white transition-colors">ES</a><a href="../index.html#proyectos" class="text-zinc-400 hover:text-white transition-colors">All projects</a></span>
+    </nav>
+
+    <header class="px-6 pt-10 md:pt-16">
+        <div class="max-w-5xl mx-auto">
+            <h1 class="font-mono font-extrabold tracking-tight text-5xl md:text-7xl break-words">dermatoH</h1>
+            <p class="font-mono text-xl md:text-2xl text-amber-400 mt-3">Online booking with a deposit</p>
+            <div class="mt-8 md:grid md:grid-cols-[1fr_auto] md:gap-16 items-start">
+                <p class="text-lg text-zinc-300 leading-relaxed max-w-[60ch]">Website for a dermatology and trichology practice in Palermo, Buenos Aires, with online booking, a deposit charged through Mercado Pago and an admin panel for the practice to manage its schedule. In November 2026 I redesigned the whole front end with photos of the practice and booking in a single step on the page.</p>
+                <dl class="mt-8 md:mt-0 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-1 gap-4 font-mono text-sm">
+                <div><dt class="text-zinc-400">Year</dt><dd class="mt-1 [overflow-wrap:anywhere]">2026</dd></div>
+                <div><dt class="text-zinc-400">Role</dt><dd class="mt-1 [overflow-wrap:anywhere]">Solo project, real client</dd></div>
+                <div><dt class="text-zinc-400">Access</dt><dd class="mt-1 [overflow-wrap:anywhere]"><a href="https://dermatoh.vercel.app" target="_blank" rel="noopener" class="text-amber-400 hover:text-amber-300 underline underline-offset-4">dermatoh.vercel.app</a></dd></div>
+                </dl>
+            </div>
+            <figure class="relative mt-12 md:mt-16">
+                <div class="glow absolute -inset-x-6 -inset-y-16 pointer-events-none" aria-hidden="true"></div>
+                <div class="relative">
+                    <div class="rounded-xl border border-white/10 bg-zinc-900 overflow-hidden">
+                        <div class="flex items-center gap-3 px-4 h-9 border-b border-white/10 font-mono text-xs text-zinc-400">
+                            <span class="flex gap-1.5 shrink-0" aria-hidden="true"><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i></span>
+                            <span class="truncate">dermatoh / index.html</span>
+                        </div>
+                        <img src="../../images/proyectos/dermatoh-v4-home.webp" width="1200" height="750" fetchpriority="high" alt="dermatoH home page with Dr. Hernayes and the book-an-appointment button" class="block w-full h-auto">
+                    </div>
+                </div>
+                <figcaption class="relative text-sm text-zinc-400 mt-3">Home page of the November 2026 redesign.</figcaption>
+            </figure>
+        </div>
+    </header>
+
+    <main class="px-6 mt-14 md:mt-20">
+        <div class="max-w-5xl mx-auto">
+
+            <section class="md:grid md:grid-cols-[13rem_1fr] md:gap-10 py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-6 md:mb-0">The problem</h2>
+                <div class="max-w-[65ch]">
+                    <div class="space-y-4 text-zinc-300 leading-relaxed">
+                    <p>Appointments were arranged by hand over WhatsApp. Every booking was a back-and-forth conversation to find a free slot.</p>
+                    <p>The practice needed patients to pick a treatment and a time on their own, leave a deposit that confirms the commitment, and the doctor to be notified without checking anything by hand. And nobody should be able to book the same slot twice.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="md:grid md:grid-cols-[13rem_1fr] md:gap-10 py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-6 md:mb-0">What I built</h2>
+                <div class="max-w-[65ch]">
+                    <dl>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Public website</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">November 2026 redesign: photos of the doctor and the practice, 21 treatments in five categories with their price and deposit, and booking in a dialog without leaving the page. WhatsApp is always at hand as a backup channel.</dd>
+                        </div>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Booking with a 30% deposit</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">Patients pick a treatment and a free slot, see what they pay now and what they pay at the practice, and go to Mercado Pago checkout. The slot is held while they pay and released only if the payment is not completed.</dd>
+                        </div>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Verified confirmation</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">When Mercado Pago reports a payment, the server looks it up with its own token before confirming anything: it never trusts the return URL or the notification body. A payment that doesn't add up (wrong amount, too late, cancelled booking) is flagged for review.</dd>
+                        </div>
+                        <div class="py-5 first:pt-0 border-b border-white/10 last:border-0">
+                            <dt class="font-mono font-bold">Admin panel</dt>
+                            <dd class="mt-2 text-zinc-400 leading-relaxed">Appointment schedule, blocking specific slots, weekly hours with special days and a list of “payments to review” so no money is lost on payments that didn't confirm a booking.</dd>
+                        </div>
+                    </dl>
+                </div>
+            </section>
+
+
+            <section class="py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-8">More screens</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    <figure class="min-w-0">
+                    <div class="rounded-xl border border-white/10 bg-zinc-900 overflow-hidden">
+                        <div class="flex items-center gap-3 px-4 h-9 border-b border-white/10 font-mono text-xs text-zinc-400">
+                            <span class="flex gap-1.5 shrink-0" aria-hidden="true"><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i></span>
+                            <span class="truncate">dermatoh / index.html#tratamientos</span>
+                        </div>
+                        <img src="../../images/proyectos/dermatoh-v4-tratamientos.webp" width="1200" height="750" loading="lazy" alt="Treatment list with price, deposit and booking button" class="block w-full h-auto">
+                    </div>
+                        <figcaption class="text-sm text-zinc-400 mt-3 leading-relaxed">Treatments and prices: each one shows its 30% deposit and opens the booking. Prices come from the server.</figcaption>
+                    </figure>
+                    <figure class="min-w-0">
+                    <div class="rounded-xl border border-white/10 bg-zinc-900 overflow-hidden">
+                        <div class="flex items-center gap-3 px-4 h-9 border-b border-white/10 font-mono text-xs text-zinc-400">
+                            <span class="flex gap-1.5 shrink-0" aria-hidden="true"><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="block w-2.5 h-2.5 rounded-full bg-white/15"></i></span>
+                            <span class="truncate">dermatoh / admin.html</span>
+                        </div>
+                        <img src="../../images/proyectos/dermatoh-panel.webp" width="1200" height="750" loading="lazy" alt="Practice admin panel with the appointment schedule" class="block w-full h-auto">
+                    </div>
+                        <figcaption class="text-sm text-zinc-400 mt-3 leading-relaxed">Admin panel. Screenshot with fictional data: real patients are never shown.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+
+            <section class="md:grid md:grid-cols-[13rem_1fr] md:gap-10 py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-6 md:mb-0">Stack</h2>
+                <div class="max-w-[65ch]">
+                    <div class="space-y-8">
+                    <div>
+                        <h3 class="text-zinc-400 text-sm mb-3">Frontend</h3>
+                        <ul class="flex flex-wrap gap-2 font-mono text-sm">
+                            <li class="px-3 py-1 border border-white/15 rounded">HTML</li> <li class="px-3 py-1 border border-white/15 rounded">CSS</li> <li class="px-3 py-1 border border-white/15 rounded">Vanilla JavaScript</li>
+                        </ul>
+                        <p class="text-zinc-400 mt-3 leading-relaxed">No dependencies on the site: just <code>fetch</code>.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-zinc-400 text-sm mb-3">Backend</h3>
+                        <ul class="flex flex-wrap gap-2 font-mono text-sm">
+                            <li class="px-3 py-1 border border-white/15 rounded">Vercel Functions</li> <li class="px-3 py-1 border border-white/15 rounded">Neon Postgres</li> <li class="px-3 py-1 border border-white/15 rounded">Mercado Pago API</li> <li class="px-3 py-1 border border-white/15 rounded">Resend</li>
+                        </ul>
+                        <p class="text-zinc-400 mt-3 leading-relaxed">Serverless functions in São Paulo, next to the database. Emails to the doctor and the patient when a booking is confirmed.</p>
+                    </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="md:grid md:grid-cols-[13rem_1fr] md:gap-10 py-14 md:py-20 border-t border-white/10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-6 md:mb-0">Decisions</h2>
+                <div class="max-w-[65ch]">
+                    <div class="space-y-5 text-zinc-400 leading-relaxed">
+                    <p><strong class="font-mono text-white">Neon instead of Supabase.</strong> I started with Supabase, but the free plan pauses projects after inactivity and once left the site without bookings. I moved to Neon, which wakes up on the first query.</p>
+                    <p><strong class="font-mono text-white">One booking per slot, in the database.</strong> A partial unique index on active bookings makes it impossible for two people to take the same slot, even if they book at the same moment. It doesn't depend on application code.</p>
+                    <p><strong class="font-mono text-white">Payments are recorded in a single SQL function.</strong> <code>registrar_pago</code> decides in one transaction whether a payment confirms the booking or goes to review, so a repeated Mercado Pago notification never duplicates anything. It has its own 11-case test.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-14 md:py-20 border-t border-white/10 md:grid md:grid-cols-[13rem_1fr] md:gap-10">
+                <h2 class="font-mono text-xl md:text-2xl font-bold mb-4 md:mb-0">See it live</h2>
+                <div>
+                    <p class="text-zinc-300 mb-6">It's live and in use.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://dermatoh.vercel.app" target="_blank" rel="noopener" class="inline-flex items-center px-5 py-3 rounded-lg font-mono text-sm font-bold transition-colors bg-white text-black hover:bg-amber-400">Open the website</a>
+                        <a href="../index.html#proyectos" class="inline-flex items-center px-5 py-3 rounded-lg font-mono text-sm font-bold transition-colors border border-white/15 hover:border-white/40">See other projects</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="border-t border-white/10 py-10 px-6 font-mono text-sm">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-zinc-400">© 2026 Lucas Giovinazzo</p>
+            <div class="flex items-center gap-6">
+                <a href="https://github.com/lucasgiovinazzo" target="_blank" rel="noopener" class="text-zinc-400 hover:text-white transition-colors">GitHub</a>
+                <a href="https://www.linkedin.com/in/lucas-giovinazzo" target="_blank" rel="noopener" class="text-zinc-400 hover:text-white transition-colors">LinkedIn</a>
+                <a href="mailto:lucas.giovinazzo@hotmail.com" class="text-zinc-400 hover:text-white transition-colors">Email</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
